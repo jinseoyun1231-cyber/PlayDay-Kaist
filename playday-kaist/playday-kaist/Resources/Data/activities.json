@@ -1,0 +1,66 @@
+[
+  {
+    "id": "movie",
+    "name": "영화 보기",
+    "emoji": "🎬",
+    "category": "실내",
+    "bringItems": ["편한 옷", "약간의 간식 비용"],
+    "avoidWear": ["소리 나는 액세서리"]
+  },
+  {
+    "id": "cafe",
+    "name": "카페 가기",
+    "emoji": "☕",
+    "category": "실내",
+    "bringItems": ["책이나 노트북"],
+    "avoidWear": ["너무 캐주얼한 차림"]
+  },
+  {
+    "id": "food",
+    "name": "맛집 탐방",
+    "emoji": "🍔",
+    "category": "실내",
+    "bringItems": ["충분한 식사 비용", "여유로운 위장"],
+    "avoidWear": ["타이트한 옷"]
+  },
+  {
+    "id": "karaoke",
+    "name": "노래방",
+    "emoji": "🎤",
+    "category": "실내",
+    "bringItems": ["물병", "충분한 시간"],
+    "avoidWear": ["답답한 옷"]
+  },
+  {
+    "id": "bowling",
+    "name": "볼링",
+    "emoji": "🎳",
+    "category": "실내",
+    "bringItems": ["편한 운동복"],
+    "avoidWear": ["치마", "굽 높은 신발"]
+  },
+  {
+    "id": "park",
+    "name": "공원 산책",
+    "emoji": "🌳",
+    "category": "실외",
+    "bringItems": ["편한 신발", "자외선 차단제", "물병"],
+    "avoidWear": ["새 신발", "정장"]
+  },
+  {
+    "id": "shopping",
+    "name": "쇼핑",
+    "emoji": "🛍️",
+    "category": "실외",
+    "bringItems": ["편한 신발", "예산 계획"],
+    "avoidWear": ["발 아픈 구두"]
+  },
+  {
+    "id": "escape",
+    "name": "방탈출",
+    "emoji": "🔐",
+    "category": "실내",
+    "bringItems": ["집중력", "친구들과의 협동심"],
+    "avoidWear": ["거추장스러운 액세서리"]
+  }
+]
