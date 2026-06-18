@@ -62,5 +62,69 @@
     "category": "실내",
     "bringItems": ["집중력", "친구들과의 협동심"],
     "avoidWear": ["거추장스러운 액세서리"]
-  }
+  },
+  {
+      "id": "picnic",
+      "name": "피크닉",
+      "emoji": "🧺",
+      "category": "실외",
+      "bringItems": ["음식", "텀블러", "돗자리", "벌레 기피제"],
+      "avoidWear": ["불편한 옷", "불편한 신발"]
+  },
+  {
+    "id": "exhibition",
+    "name": "전시회·미술관",
+    "emoji": "🖼️",
+    "category": "실내",
+    "bringItems": ["카메라나 스마트폰", "문화 상품권·전시 티켓"],
+    "avoidWear": ["걸을 때 소리 나는 구두"]
+  },
+  {
+    "id": "bookstore",
+    "name": "독서 카페·북카페",
+    "emoji": "📚",
+    "category": "실내",
+    "bringItems": ["읽고 싶던 책 리스트", "차분한 마음가짐"],
+    "avoidWear": ["바스락거리는 재질의 옷"]
+  },
+  {
+    "id": "ott",
+    "name": "방구석 OTT 정주행",
+    "emoji": "🍿",
+    "category": "실내",
+    "bringItems": ["OTT 계정", "배달 앱 잔액"],
+    "avoidWear": ["외출복", "불편한 청바지"]
+  },
+  {
+    "id": "skate",
+    "name": "아이스링크",
+    "emoji": "⛸️",
+    "category": "실내",
+    "bringItems": ["개인 장갑(필수)", "따뜻한 외투"],
+    "avoidWear": ["반바지", "살이 비치는 스타킹"]
+  },
+  {
+    "id": "observatory",
+    "name": "야경 보러 가기",
+    "emoji": "✨",
+    "category": "실외",
+    "bringItems": ["따뜻한 겉옷", "돗자리"],
+    "avoidWear": ["얇은 옷"]
+  },
+  {
+    "id": "drive",
+    "name": "근교 드라이브",
+    "emoji": "🚗",
+    "category": "실외",
+    "bringItems": ["신나는 플레이리스트", "톨비"],
+    "avoidWear": ["멀미를 유발하는 답답한 옷"]
+  },
+  {
+    "id": "baseball",
+    "name": "야구장 직관",
+    "emoji": "⚾",
+    "category": "실외",
+    "bringItems": ["응원 도구", "선글라스"],
+    "avoidWear": ["상대 팀 유니폼 색상"]
+  },
 ]

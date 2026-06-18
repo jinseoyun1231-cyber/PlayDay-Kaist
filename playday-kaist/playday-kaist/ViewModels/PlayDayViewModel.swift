@@ -16,8 +16,8 @@ final class PlayDayViewModel: ObservableObject {
 
     func loadActivities() {
         guard let url = Bundle.main.url(forResource: "activities", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let list = try? JSONDecoder().decode([Activity].self, from: data) else {
+                let data = try? Data(contentsOf: url),
+                let list = try? JSONDecoder().decode([Activity].self, from: data) else {
             print("⚠️ activities.json 을 불러오지 못했습니다.")
             return
         }

@@ -3,6 +3,7 @@
 import SwiftUI
 
 struct ResultView: View {
+    @Binding var path: NavigationPath
     @EnvironmentObject var viewModel: PlayDayViewModel
     @Environment(\.dismiss) private var dismiss
 
@@ -55,8 +56,9 @@ struct ResultView: View {
                     .padding(.horizontal)
                     .padding(.top, 8)
                     Button{
-                        ContentView()
-                        dismiss()
+                        if path.count >= 2 {
+                            path.removeLast(2)
+                        }
                     }
                     label: {
                         Text("만족스러워요.")
